@@ -1,0 +1,25 @@
+# IDEA 配置文件夹
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Maven 编译输出目录
+target/
+build/
+dist/
+
+# 依赖包
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# 系统/临时文件
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
